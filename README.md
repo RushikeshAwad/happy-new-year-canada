@@ -1,6 +1,6 @@
 # Happy New Year from Canada
 
-A walkable 3D New Year card that runs in the browser, on phones and computers. This is a work in progress, and feedback is welcome.
+A walkable 3D New Year card that runs in the browser, on phones and computers.
 
 **[Open the card](https://rushikeshawad.github.io/happy-new-year-canada/)**
 
@@ -9,18 +9,26 @@ A walkable 3D New Year card that runs in the browser, on phones and computers. T
 ## What's inside
 
 - A skating rink with a glowing 2027, and places from coast to coast around it: Niagara Falls, Toronto, Vancouver, the Rockies, the Prairies, the North, Québec City, New Brunswick, Prince Edward Island, Nova Scotia, and Newfoundland and Labrador
+- An opening flight past Niagara Falls, which you can tap to skip
 - Four views: look, walk, ride the train, fly behind a bush plane
-- Northern lights, fireworks and Auld Lang Syne
+- Night, morning and dusk, with northern lights at night
+- Villagers who skate, wave and cheer, and polar bear cubs that play
+- A fireworks finale and Auld Lang Syne
 
 ## Send it to a friend
 
 Tap **Send a card**, or write the link yourself. Put their name after `#` and yours after `~`, for example `#Holly~Nick`. Names stay in the link and the browser, and are never sent to a server.
 
-## Reviewing the code
+## How it works
 
-Everything is in `index.html`: the page, the scene and the animation loop. `three.min.js` is the [Three.js](https://threejs.org) library. There is no build step and there are no 3D model files.
+Everything is in `index.html`: the page, the scene and the animation loop. `three.min.js` is the [Three.js](https://threejs.org) library. There is no build step, and there are no 3D model files or audio files.
 
-The main goal now is to make it feel less flat, with better materials, lighting, water and movement, while staying smooth on a phone. Ideas are welcome as issues.
+- **Water, ice, snow, rock and wood** are worked out in shaders, so there are no large textures to download.
+- **Mist, snow and swaying trees** are moved by the graphics chip.
+- **Repeated shapes** are drawn together, shadows are drawn once, and sharpness drops automatically on slower phones.
+- **Reduced motion** is respected, and devices without 3D get a picture with the greeting and a working Send a card button.
+
+Ideas are welcome as issues.
 
 ## Run it locally
 
