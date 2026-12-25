@@ -9,10 +9,10 @@ A walkable 3D New Year card that runs in the browser, on phones and computers.
 ## What's inside
 
 - A skating rink with a glowing 2027, and places from coast to coast around it: Niagara Falls, Toronto, Vancouver, the Rockies, the Prairies, the North, Québec City, New Brunswick, Prince Edward Island, Nova Scotia, and Newfoundland and Labrador
-- An opening flight past Niagara Falls, which you can tap to skip
-- Four views: look, walk, ride the train, fly behind a bush plane
+- A 50 second opening tour that visits every place by name, which you can tap to skip
+- Four views: look, walk, ride the train, fly behind a bush plane. Tap Walk from the train or plane to step off right where you are
 - Night, morning and dusk, with northern lights at night
-- Villagers who skate, wave and cheer, and polar bear cubs that play
+- Villagers who skate, wave and cheer, and a polar bear who waves hello while her cubs play
 - A fireworks finale and Auld Lang Syne
 
 ## Send it to a friend
