@@ -40,6 +40,10 @@ python3 -m http.server
 
 Then open http://localhost:8000.
 
+## Licence
+
+MIT, see [LICENSE](LICENSE). You're welcome to use and change this card, as long as you keep the copyright notice. The map shapes in the `MAP` constant are the exception, they stay under the Open Database License, as noted below.
+
 ## Credits
 
 Idea and direction by [Rushikesh Awad](https://github.com/RushikeshAwad). Code written with Claude, by Anthropic.
